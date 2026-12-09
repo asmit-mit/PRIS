@@ -5,6 +5,7 @@ nlp_pipeline/env/
 __pycache__/
 *.pyc
 *.sqlite3
+!backend/db.sqlite3
 .env
 
 # React / Node

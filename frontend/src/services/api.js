@@ -1,8 +1,10 @@
 import axios from 'axios';
 
+const API_ORIGIN = (import.meta.env.VITE_API_URL || 'http://127.0.0.1:8000').replace(/\/+$/, '');
+
 const api = axios.create({
-  baseURL: 'http://127.0.0.1:8000/api',
-  timeout: 10000,
+  baseURL: '${API_ORIGIN}/api',
+  timeout: 65000,
   headers: {
     'Content-Type': 'application/json',
   },
